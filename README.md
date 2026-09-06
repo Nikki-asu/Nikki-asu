@@ -58,11 +58,11 @@ Currently building a multi-phase care logging app in Power Apps for a senior liv
 |---|---|---|
 | **[ASMS](https://github.com/Nikki-asu/ASMS)** · [↗ Live](https://asms-gtz2.onrender.com/login) | Full-stack automotive shop management system. Tracks owners, vehicles, and service history with full CRUD across a normalized schema. Two-tier auth with live Supabase database and rate-limited demo mode. | `Flask` `PostgreSQL` `Supabase` |
 | **[GameShelf](https://github.com/Nikki-asu/GameShelf)** · [↗ Live](https://gameshelf-3clk.onrender.com/board) | Game tracking and reviewing app. Users manage shelves, leave star ratings and reviews, and browse by genre. IGDB API for live game metadata, bcrypt authentication. | `Flask` `XML` `IGDB API` |
-| **[311-Signal-Detection](https://github.com/Nikki-asu/311-signal-detection)** | Python ETL pipeline processing Toronto Open Data 311 service requests. Detects rising complaint categories and hotspot locations using z-score and trend analysis. Outputs charts, CSVs, and a narrative summary. | `Python` `pandas` `scipy` |
+
 
 ---
 
 ### Currently
 
 - Finishing B.S. Computer Science at ASU · Dec 2026
-- Building a multi-phase Power Apps care logging system
+
